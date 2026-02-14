@@ -3,8 +3,8 @@
   "type": "module",
   "private": true,
   "engines": {
-    "node": "v20.19.5",
-    "npm": "10.8.2"
+    "node": ">=20",
+    "npm": ">=10"
   },
   "overrides": {
     "@nuxtjs/mdc": "0.17.2"
